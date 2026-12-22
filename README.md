@@ -16,15 +16,24 @@
 
 <br />
 
-### ✦ a little about me
+### a little about me
 
 i'm a self-taught developer who likes turning ideas into things people can actually use. i build on windows and learn by shipping, experimenting, and figuring things out along the way.
 
-- exploring **web development, interactive experiences, discord bots, and UI/UX**
-- interested in **cyber security, OSINT, and finding bugs**
-- when i'm away from code, i'm probably **editing or remixing music**
+### what i do
 
-### ✦ things i've made
+| | |
+| --- | --- |
+| <img src="assets/kerno/code.svg" width="16" height="16" alt="" /> &nbsp; Coding | <img src="assets/kerno/globe.svg" width="16" height="16" alt="" /> &nbsp; Web development |
+| <img src="assets/kerno/cpu.svg" width="16" height="16" alt="" /> &nbsp; Discord bot development | <img src="assets/kerno/shield.svg" width="16" height="16" alt="" /> &nbsp; Cyber security |
+| <img src="assets/kerno/search.svg" width="16" height="16" alt="" /> &nbsp; OSINT | <img src="assets/kerno/video.svg" width="16" height="16" alt="" /> &nbsp; Video editing |
+| <img src="assets/kerno/music.svg" width="16" height="16" alt="" /> &nbsp; Audio editing | <img src="assets/kerno/camera.svg" width="16" height="16" alt="" /> &nbsp; Content creation |
+| <img src="assets/kerno/palette.svg" width="16" height="16" alt="" /> &nbsp; UI/UX design | <img src="assets/kerno/terminal.svg" width="16" height="16" alt="" /> &nbsp; Script development |
+| <img src="assets/kerno/gamepad.svg" width="16" height="16" alt="" /> &nbsp; Game development | |
+
+<sub>icons from my [Kerno Icons](https://github.com/Ascyfr/Kerno-Icon-Library) library.</sub>
+
+### things i've made
 
 **[Yuki Voice Companion](https://yukii-ai.vercel.app/)**  
 a browser-based AI companion with a 3D avatar, voice conversations, and memory.  
@@ -34,19 +43,19 @@ a browser-based AI companion with a 3D avatar, voice conversations, and memory.
 a handcrafted SVG icon library with multiple styles, customization, and an in-browser inspector.  
 ↳ [explore kerno](https://github.com/Ascyfr/Kerno-Icon-Library)
 
-### ✦ tools & tech
+### tools & tech
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,threejs,git,windows&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Three.js, Git, and Windows" />
 </p>
 
-### ✦ beyond the code
+### beyond the code
 
 - head moderator, art moderator, and bot developer at [yapin.gg](https://yapin.gg/)
 - found and reported bugs on **ace.me, yapin.gg, jugs.lol, and antivpn.cloud**
 - making and sharing remixes on [SoundCloud](https://soundcloud.com/ascyfr)
 
-### ✦ github activity
+### github activity
 
 <div align="center">
   <a href="https://github.com/Ascyfr">
